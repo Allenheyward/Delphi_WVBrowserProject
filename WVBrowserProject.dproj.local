@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.410,=C:\Users\chen7\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.052,=C:\Users\chen7\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.506,C:\Users\chen7\Documents\Embarcadero\Studio\Projects\Unit1.pas=D:\myapp\IDM\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.262,C:\Users\chen7\Documents\Embarcadero\Studio\Projects\Project1.dproj=D:\myapp\IDM\Project1.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.506,C:\Users\chen7\Documents\Embarcadero\Studio\Projects\Unit1.dfm=D:\myapp\IDM\Unit1.dfm</Transaction>
+    <Transaction>2025-12-09 14:13:56.819,D:\myapp\DelphiWVBrowserProject\新建文件夹\WVBrowserProject.dproj=D:\myapp\DelphiWVBrowserProject\Project1.dproj</Transaction>
+    <Transaction>2025-12-09 14:14:40.257,D:\myapp\DelphiWVBrowserProject\新建文件夹\unit_Main.pas=D:\myapp\DelphiWVBrowserProject\Unit1.pas</Transaction>
+    <Transaction>2025-12-09 14:14:40.257,D:\myapp\DelphiWVBrowserProject\新建文件夹\unit_Main.dfm=D:\myapp\DelphiWVBrowserProject\Unit1.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
